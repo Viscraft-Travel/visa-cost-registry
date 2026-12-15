@@ -1,13 +1,13 @@
 base: INR
-fetched_at: '2026-12-14T14:40:34.424Z'
-as_of: '2026-12-11'
+fetched_at: '2026-12-15T19:43:57.045Z'
+as_of: '2026-12-15'
 source: https://api.frankfurter.dev/v1/latest
 rates:
-  EUR: 100
-  GBP: 119.7533
-  USD: 92.4214
-  CAD: 64.4164
-  AUD: 60.3828
-  NZD: 49.838
-  CNY: 13.8343
-  JPY: 0.5733
+  EUR: 98.7362
+  GBP: 117.9899
+  USD: 91.9963
+  CAD: 63.743
+  AUD: 59.2628
+  NZD: 49.2368
+  CNY: 13.7338
+  JPY: 0.5677
